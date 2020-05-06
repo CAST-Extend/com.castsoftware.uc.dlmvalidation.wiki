@@ -10,7 +10,6 @@ Welcome to the com.castsoftware.uc.dlmvalidation wiki!
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
-   - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
 - [How to execute from CLI](#Bat)
@@ -87,7 +86,7 @@ The excel document contains the following columns in the Summary Sheet
 
 * **Audit check** includes the name of the check (for this report, see available checks above).
 * **Check Value** includes the numeric value resulting from the check executed by the current audit.
-* **Check Status** includes the result of applying the defined **Threshold** and **Overall Threshold** to the **Check Value**. Its value should be PASSED or FAILED.
+* **Check Status** includes the result of the check. Its value should be PASSED or FAILED.
 * **Detail Report** includes the link to the detail report sheet if available
 * **AIA Interpretations/Actions** includes some useful information about the check and recommendations on actions to follow if the check result is FAILED.
 * **Final Verdict** include the final result of the audit report based on audit results. Its value can be GO or NO GO.
