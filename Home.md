@@ -76,11 +76,11 @@ The extension will produce an Excel report as output. Validate that the report w
 ## What results can you expect?
 
 The extension output is an Excel document with the following check:
-    * **Unreviewed DLMs Count**: Audit that detects if there are dynamic links that have been not reviewed.
-      * Number of unreviewed dynamic links 
-      * Audit result text would be 
-        * FAILED if the count of unreviewed dynamic links is greater than 0
-        * PASSED otherwise
+* **Unreviewed DLMs Count**: Audit that detects if there are dynamic links that have been not reviewed.
+  * Number of unreviewed dynamic links 
+  * Audit result text would be 
+    * FAILED if the count of unreviewed dynamic links is greater than 0
+    * PASSED otherwise
 
 The excel document contains the following columns in the Summary Sheet
 
