@@ -139,7 +139,7 @@ None reported yet. Please report the issues to tooling team
 ## Versions
 ### Version 1.0.0 
 ### Version 1.0.1
-  - Fixed the formatting and details reports issue.
+- Fixed the formatting and details reports issue.
 
 
 
