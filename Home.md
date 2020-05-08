@@ -24,11 +24,6 @@ CAST AIP is a complete solution for measuring an application. It becomes very cr
 
 This extension will be useful in all applications as it will detect and report if there are dynamic links that have not been reviewed. Offering information as the total number of links that have been validated and/or ignored and per object types.
 
-If the audit result is FAILED (which means that there are unreviewed dynamic links), the following actions are recommended:
-
-1. Check if [Automatic Link Validator Extension](https://extendng.castsoftware.com/#/extension?id=com.castsoftware.automaticlinksvalidator&version=latest) is installed
-2. [Review Dynamic Links](https://doc.castsoftware.com/display/DOC83/Validate+Dynamic+Links) to validate or ignore remaining dynamic links
-
 <a name="situation"></a>
 ##  In what situation should you install this extension?
 This extension should be used for all applications when doing onboarding or re-scan, especially if using AIP Console.
@@ -103,6 +98,11 @@ In the detail report sheet (DLM), this report provides the following additional 
     - Second object_type_str column indicates the type of called objects
     - Type column indicates the action taken for links between these types of objects: **validated** or **ignored**
     - Count column indicates the number of links that exist between these types of objects.
+
+If the audit result is FAILED (which means that there are unreviewed dynamic links), the following actions are recommended:
+
+1. Check if [Automatic Link Validator Extension](https://extendng.castsoftware.com/#/extension?id=com.castsoftware.automaticlinksvalidator&version=latest) is installed
+2. [Review Dynamic Links](https://doc.castsoftware.com/display/DOC83/Validate+Dynamic+Links) to validate or ignore remaining dynamic links
 
 <a name="Bat"></a>
 ## How to execute from CLI
