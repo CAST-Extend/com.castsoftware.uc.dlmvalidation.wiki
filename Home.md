@@ -141,7 +141,7 @@ None reported yet. Please report the issues to tooling team
 ### Version 1.0.1
 - Fixed the formatting and details reports issue.
 ### Version 1.0.2
-- Modified the checks and added the disable mail functionality in batch file
+- Modified the checks and added the functionality to disable mail in batch file
 
 
 
